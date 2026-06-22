@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://r1oqvhhcetlh"]
 
-[ext_resource type="Texture2D" uid="uid://c2gfbyncsnyp7" path="res://art/enemyFlyingAlt_1.png" id="1_7rqy1"]
+[ext_resource type="Texture2D" uid="uid://q5dd8ywd57i2" path="res://art/enemyFlyingAlt_1.png" id="1_7rqy1"]
 [ext_resource type="Script" uid="uid://c70trpoil37ex" path="res://Scripts/mob.gd" id="1_o80aq"]
-[ext_resource type="Texture2D" uid="uid://bmxb2jio0k5gi" path="res://art/enemyFlyingAlt_2.png" id="2_o80aq"]
-[ext_resource type="Texture2D" uid="uid://ci1bluibf2ksm" path="res://art/enemySwimming_1.png" id="3_3eh6w"]
-[ext_resource type="Texture2D" uid="uid://cjk4jd3d8sros" path="res://art/enemySwimming_2.png" id="4_gcfvf"]
-[ext_resource type="Texture2D" uid="uid://davb2s28yfhqx" path="res://art/enemyWalking_1.png" id="5_o6sl4"]
-[ext_resource type="Texture2D" uid="uid://bd2o7kev47eas" path="res://art/enemyWalking_2.png" id="6_ngef6"]
+[ext_resource type="Texture2D" uid="uid://c2f2jwrclnt2w" path="res://art/enemyFlyingAlt_2.png" id="2_o80aq"]
+[ext_resource type="Texture2D" uid="uid://h4i87nj6hc46" path="res://art/enemySwimming_1.png" id="3_3eh6w"]
+[ext_resource type="Texture2D" uid="uid://bp2m5e6h57t80" path="res://art/enemySwimming_2.png" id="4_gcfvf"]
+[ext_resource type="Texture2D" uid="uid://blsdr4bed68w2" path="res://art/enemyWalking_1.png" id="5_o6sl4"]
+[ext_resource type="Texture2D" uid="uid://dxa7454n36nop" path="res://art/enemyWalking_2.png" id="6_ngef6"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ganfo"]
 animations = [{
@@ -56,7 +56,7 @@ script = ExtResource("1_o80aq")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=996517921]
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_ganfo")
-animation = &"walk"
+animation = &"fly"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1754332575]
 rotation = 1.5707964
